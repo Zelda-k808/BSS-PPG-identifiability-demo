@@ -1,0 +1,10 @@
+# Generated experiment CSV exports
+bss_*_results.csv
+
+# Jupyter / Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
